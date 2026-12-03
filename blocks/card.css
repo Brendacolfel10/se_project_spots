@@ -8,6 +8,7 @@
     aspect-ratio: 1 / 1;
     object-fit: cover;
     display: block;
+    border-radius: 8px;
 }
 
 .card__content {
@@ -21,6 +22,7 @@
 .card__title {
     margin: 0;
     min-width: 0;
+    max-width: 353px;
     font-family: "poppins", Arial, sans-serif;
     font-weight: 500;
     font-size: 20px;
@@ -29,12 +31,6 @@
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
-}
-
-.card__title:hover {
-    white-space: normal;
-    overflow: visible;
-    text-overflow: clip;
 }
 
 .card__like-btn {
@@ -54,6 +50,10 @@
 @media screen and (max-width: 627px) {
     .card__image {
         height: 288px;
+    }
+
+    .card__title {
+        max-width: 235px;
     }
 
 }
